@@ -24,23 +24,23 @@ rust/kpui   rust/gpui   iroh/p2p   java-21/agent   livekit/voice   mcp/skills
 
 ### Native Desktop
 
-- **[Gmark](https://github.com/kongweiguang/Gmark)** — 本地优先桌面工作台，支持 Markdown 所见即所得编辑、离线 Typst 排版、代码阅读与零 LSP 符号跳转，以及 JSON/JSONL、CSV/TSV、SVG 与 PDF 预览
-- **[Kerminal](https://github.com/kongweiguang/Kerminal)** — 原生桌面终端与远程工作台，支持 SSH / SFTP / 嵌入式 RDP / 串口分屏、Docker / Podman / tmux 运维、双模 MCP AI Agent 与零 WebView [原生插件系统](https://github.com/kongweiguang/Kerminal-Plugins)
-- **[nnDesk](https://github.com/kongweiguang/nndesk)** — 基于 Iroh 1.5 P2P 的超低延迟原生远程桌面，支持 4:4:4 / 10-bit HDR 硬编、多屏与虚拟屏、语音对讲及文件传输，配套 [Mobile](https://github.com/kongweiguang/nndesk-mobile)（Android / iOS）、零安装 [Web](https://github.com/kongweiguang/nndesk-web) 与自托管 [Server](https://github.com/kongweiguang/nndesk-server)
+- **[Gmark](https://github.com/kongweiguang/Gmark)** — Local-first desktop workbench built with Rust & GPUI for WYSIWYG Markdown, offline Typst, fast code reading with zero-LSP symbol navigation, and JSON/JSONL, CSV/TSV, SVG & PDF previews
+- **[Kerminal](https://github.com/kongweiguang/Kerminal)** — Native desktop terminal & remote workbench with local/SSH/SFTP/embedded RDP/serial splits, Docker/Podman/tmux ops, dual-mode MCP AI Agent, and a zero-WebView [native plugin system](https://github.com/kongweiguang/Kerminal-Plugins)
+- **[nnDesk](https://github.com/kongweiguang/nndesk)** — Ultra-low-latency P2P remote desktop powered by Iroh 1.5 with 4:4:4 / 10-bit HDR hardware encoding, multi-display & virtual display, voice chat, and file transfer — paired with [Mobile](https://github.com/kongweiguang/nndesk-mobile) (Android / iOS), zero-install [Web](https://github.com/kongweiguang/nndesk-web), and self-hosted [Server](https://github.com/kongweiguang/nndesk-server)
 
 ### Native UI · [kpui-rs](https://github.com/kpui-rs)
 
-- **[KPUI](https://github.com/kpui-rs/kpui)** — 超轻量（`<= 2.5 MB`）、Agent-First 的 Rust 原生桌面 UI 框架，基于 32B `Slot` 内核、Direct3D 11 AOT 与 CPU SIMD 渲染，内置无头测试 `kpui_test` 与 `kpui_mcp`，配套[双语文档站](https://kpui-rs.github.io/kpui-docs/)
-- **[Kode](https://github.com/kpui-rs/kode)** — 基于 Rust + KPUI 构建的零 WebView 原生代码编辑器与工作台，提供 GB 级文本缓冲、ConPTY 终端与 Git Diff
+- **[KPUI](https://github.com/kpui-rs/kpui)** — Ultra-compact (`<= 2.5 MB`), Agent-First native desktop UI framework in Rust built on a 32B `Slot` kernel, Direct3D 11 AOT & CPU SIMD rendering, headless `kpui_test`, and `kpui_mcp` ([Docs](https://kpui-rs.github.io/kpui-docs/en/))
+- **[Kode](https://github.com/kpui-rs/kode)** — Zero-WebView native code editor & workbench built on Rust & KPUI, featuring GB-scale text buffers, a ConPTY terminal, and Git diff
 
 ### AI Agent & Realtime Voice · [OpenJa](https://github.com/open-ja)
 
-- **[Ja](https://github.com/open-ja/ja)** — 极简纯 Java 21 后端 AI Agent 运行时，提供双循环运行时、树形会话、持久化工具账本、统一 HITL 审批、结构化输出、MCP / Skills、Docker 沙箱及 Spring Boot / Solon Starter，配套[在线文档](https://open-ja.github.io/ja-docs/)与[参考应用](https://github.com/open-ja/ja-agent-demo)
-- **[livekit-java](https://github.com/open-ja/livekit-java)** — JDK 21 LiveKit 实时音视频 SDK，基于 JNA 直连官方 Rust `livekit-ffi`（零 Python 侧车），支持 Room、音视频 PCM、Data Streams、RPC、E2EE 与 DataTrack
-- **[livekit-agents-java](https://github.com/open-ja/livekit-agents-java)** — 轻量、厂商中立的 JDK 21 实时语音 Agent 工作流底座，基于虚拟线程同进程运行，内置 Silero VAD v5 / Smart Turn v3 端侧检测，可桥接 [Ja](https://github.com/open-ja/ja)、AgentScope Java、Spring AI、LangChain4j 等框架
+- **[Ja](https://github.com/open-ja/ja)** — Minimal, pure Java 21 backend AI Agent runtime with a dual-loop core, tree sessions, durable tool ledgers, unified HITL suspension, structured output, MCP / Skills, Docker sandbox, and Spring Boot / Solon starters ([Docs](https://open-ja.github.io/ja-docs/en/) · [Demo](https://github.com/open-ja/ja-agent-demo))
+- **[livekit-java](https://github.com/open-ja/livekit-java)** — Community JDK 21 LiveKit realtime SDK over official Rust `livekit-ffi` via JNA (no Python sidecar), supporting Room, Audio/Video PCM, Data Streams, RPC, E2EE & DataTrack
+- **[livekit-agents-java](https://github.com/open-ja/livekit-agents-java)** — Lightweight, vendor-neutral JDK 21 realtime voice agent runtime running in-process on virtual threads, with built-in Silero VAD v5 / Smart Turn v3 and 1-lambda bridges to [Ja](https://github.com/open-ja/ja), AgentScope Java, Spring AI & LangChain4j
 
 <br />
 
 <p align="center">
-  <sub>偏爱低开销与快响应，把每天要用的工具打磨顺手。</sub>
+  <sub>Low overhead, instant response — crafting the tools I use every day.</sub>
 </p>
