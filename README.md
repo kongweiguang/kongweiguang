@@ -1,9 +1,9 @@
 ```bash
 $ whoami
-kongweiguang — native desktop & UI, AI agent & realtime voice builder
+kongweiguang — native desktop, AI agent & realtime voice builder
 
 $ ls ~/focus
-rust/kpui   rust/gpui   iroh/p2p   java-21/agent   livekit/voice   mcp/skills
+rust/gpui   iroh/p2p   java-21/agent   livekit/voice   mcp/skills
 ```
 
 <p align="center">
@@ -11,9 +11,6 @@ rust/kpui   rust/gpui   iroh/p2p   java-21/agent   livekit/voice   mcp/skills
     <a href="https://github.com/kongweiguang/Gmark">Gmark</a> ·
     <a href="https://github.com/kongweiguang/Kerminal">Kerminal</a> ·
     <a href="https://github.com/kongweiguang/nndesk">nnDesk</a> ·
-    <a href="https://github.com/kpui-rs/kpui">KPUI</a> ·
-    <a href="https://github.com/kpui-rs/kode">Kode</a>
-    <br />
     <a href="https://github.com/open-ja/ja">Ja</a> ·
     <a href="https://github.com/open-ja/livekit-java">livekit-java</a> ·
     <a href="https://github.com/open-ja/livekit-agents-java">livekit-agents-java</a>
@@ -27,11 +24,6 @@ rust/kpui   rust/gpui   iroh/p2p   java-21/agent   livekit/voice   mcp/skills
 - **[Gmark](https://github.com/kongweiguang/Gmark)** — Local-first desktop workbench built with Rust & GPUI for WYSIWYG Markdown, offline Typst, fast code reading with zero-LSP symbol navigation, and JSON/JSONL, CSV/TSV, SVG & PDF previews
 - **[Kerminal](https://github.com/kongweiguang/Kerminal)** — Native desktop terminal & remote workbench with local/SSH/SFTP/embedded RDP/serial splits, Docker/Podman/tmux ops, dual-mode MCP AI Agent, and a zero-WebView [native plugin system](https://github.com/kongweiguang/Kerminal-Plugins)
 - **[nnDesk](https://github.com/kongweiguang/nndesk)** — Ultra-low-latency P2P remote desktop powered by Iroh 1.5 with 4:4:4 / 10-bit HDR hardware encoding, multi-display & virtual display, voice chat, and file transfer — paired with [Mobile](https://github.com/kongweiguang/nndesk-mobile) (Android / iOS), zero-install [Web](https://github.com/kongweiguang/nndesk-web), and self-hosted [Server](https://github.com/kongweiguang/nndesk-server)
-
-### Native UI · [kpui-rs](https://github.com/kpui-rs)
-
-- **[KPUI](https://github.com/kpui-rs/kpui)** — Ultra-compact (`<= 2.5 MB`), Agent-First native desktop UI framework in Rust built on a 32B `Slot` kernel, Direct3D 11 AOT & CPU SIMD rendering, headless `kpui_test`, and `kpui_mcp` ([Docs](https://kpui-rs.github.io/kpui-docs/en/))
-- **[Kode](https://github.com/kpui-rs/kode)** — Zero-WebView native code editor & workbench built on Rust & KPUI, featuring GB-scale text buffers, a ConPTY terminal, and Git diff
 
 ### AI Agent & Realtime Voice · [OpenJa](https://github.com/open-ja)
 
